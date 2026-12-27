@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "vaft qualite max (non officiel)",
+  "version": "37.2.0",
+  "description": "Bloque les pubs video sur Twitch. Base : TwitchAdSolutions (pixeltris).",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": ["*://*.twitch.tv/*"],
+      "js": ["vaft.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
