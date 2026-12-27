@@ -6,18 +6,19 @@ Disponible en extension (Chrome, Edge) et en userscript (Tampermonkey).
 Version modifiée du script **vaft** de [TwitchAdSolutions](https://github.com/pixeltris/TwitchAdSolutions).
 Projet non officiel, sans lien avec Twitch.
 
+## Installer (le plus simple)
+
+**[Ouvrir la page d'installation](https://genuge.github.io/vaft-ad-blocker-for-twitch-max-quality/)** : 4 étapes, environ 3 minutes, avec Tampermonkey.
+Les mises à jour s'installent ensuite toutes seules.
+
 ## Installer l'extension (Chrome, Edge)
+
+Sans Tampermonkey, mais sans mises à jour automatiques.
 
 1. Clique sur **Code > Download ZIP**, puis extrais le ZIP dans un dossier que tu garderas.
 2. Ouvre `chrome://extensions` ou `edge://extensions` et active le **mode développeur**.
 3. Clique sur **Charger l'extension non empaquetée** et choisis le dossier `extension`.
 4. Recharge Twitch.
-
-## Installer le userscript (Tampermonkey)
-
-1. Crée un nouveau script dans Tampermonkey.
-2. Remplace tout son contenu par celui de `vaft-ad-blocker-for-twitch-max-quality.user.js`.
-3. Enregistre et recharge Twitch.
 
 N'active pas l'extension et le userscript en même temps, ni un autre bloqueur dédié à Twitch.
 
@@ -27,7 +28,7 @@ N'active pas l'extension et le userscript en même temps, ni un autre bloqueur d
 - Ils sont interrogés en parallèle et restent ouverts pendant la pub.
 - Les segments sont renumérotés à chaque changement de flux, pour éviter que le lecteur se bloque.
 - Le 360p ne sert qu'en dernier recours.
-- La mise à jour automatique est retirée.
+- Les mises à jour automatiques viennent de ce dépôt.
 
 ## Limites connues
 

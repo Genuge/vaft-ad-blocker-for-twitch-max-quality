@@ -1,7 +1,10 @@
 // ==UserScript==
 // @name         vaft ad blocker for twitch max quality
 // @namespace    https://github.com/pixeltris/TwitchAdSolutions
-// @version      37.2.0
+// @version      37.2.1
+// @homepageURL  https://github.com/Genuge/vaft-ad-blocker-for-twitch-max-quality
+// @updateURL    https://raw.githubusercontent.com/Genuge/vaft-ad-blocker-for-twitch-max-quality/main/vaft-ad-blocker-for-twitch-max-quality.user.js
+// @downloadURL  https://raw.githubusercontent.com/Genuge/vaft-ad-blocker-for-twitch-max-quality/main/vaft-ad-blocker-for-twitch-max-quality.user.js
 // @description  Multiple solutions for blocking Twitch ads (vaft)
 // @author       https://github.com/cleanlock/VideoAdBlockForTwitch#credits
 // @match        *://*.twitch.tv/*
