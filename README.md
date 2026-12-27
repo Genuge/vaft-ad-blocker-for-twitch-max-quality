@@ -1,3 +1,5 @@
+**Français** | [English](README.en.md)
+
 # vaft ad blocker for twitch max quality
 
 Bloque les pubs vidéo sur Twitch en gardant la meilleure qualité d'image possible pendant la pub.
@@ -8,7 +10,7 @@ Projet non officiel, sans lien avec Twitch.
 
 ## Installer (le plus simple)
 
-**[Ouvrir la page d'installation](https://genuge.github.io/vaft-ad-blocker-for-twitch-max-quality/)** : 4 étapes, environ 3 minutes, avec Tampermonkey.
+**[Ouvrir la page d'installation](https://genuge.github.io/vaft-ad-blocker-for-twitch-max-quality/#fr)** : 4 étapes, environ 3 minutes, avec Tampermonkey.
 Les mises à jour s'installent ensuite toutes seules.
 
 ## Installer l'extension (Chrome, Edge)
