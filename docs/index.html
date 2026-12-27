@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installer vaft ad blocker for twitch max quality</title>
+<meta name="description" content="Installer le bloqueur de pubs vidéo pour Twitch en 4 étapes, environ 3 minutes.">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f7f5; --card: #fff; --text: #1b211d; --muted: #59635c; --line: #d9ded9; --accent: #0b6b4b; --on-accent: #fff; --note: #fff4d6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121614; --card: #1b211e; --text: #edf2ee; --muted: #a5b0a8; --line: #323b35; --accent: #5fd3a5; --on-accent: #08241a; --note: #35301c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.55 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: clamp(1.7rem, 6vw, 2.4rem); line-height: 1.15; margin: 0 0 12px; text-wrap: balance; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 8px; }
+  p { margin: 0 0 12px; }
+  .intro { color: var(--muted); margin-bottom: 28px; }
+  ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  ol.steps > li { counter-increment: step; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 22px 14px 72px; margin-bottom: 14px; }
+  ol.steps > li::before { content: counter(step); position: absolute; left: 20px; top: 20px; width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); font-weight: 700; display: grid; place-items: center; line-height: 1; }
+  li ul { margin: 0 0 12px; padding-left: 20px; }
+  .btn { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 650; text-decoration: none; padding: 13px 22px; border-radius: 8px; margin: 4px 0 12px; }
+  .btn:hover { filter: brightness(1.1); }
+  a { color: var(--accent); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .small { font-size: .9rem; color: var(--muted); }
+  .note { background: var(--note); border-radius: 12px; padding: 16px 20px 6px; margin: 0 0 20px; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  summary { cursor: pointer; font-weight: 650; }
+  details p { margin-top: 10px; }
+  .help { margin-top: 36px; }
+  footer { margin-top: 28px; }
+  @media (max-width: 480px) { ol.steps > li { padding: 68px 18px 12px; } ol.steps > li::before { left: 18px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bloquer les pubs vidéo sur Twitch</h1>
+  <p class="intro">4 étapes, environ 3 minutes. À faire sur un ordinateur, avec Chrome ou Edge.</p>
+
+  <div class="note" id="mobile" hidden><p>Tu es sur un téléphone ou une tablette. Ouvre cette page sur ton ordinateur pour faire l'installation.</p></div>
+
+  <ol class="steps">
+    <li>
+      <h2>Installe Tampermonkey</h2>
+      <p>C'est l'extension gratuite qui fait fonctionner le bloqueur.</p>
+      <a class="btn" id="store" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank" rel="noopener">Installer Tampermonkey</a>
+      <p class="small">Autre navigateur :
+        <a href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank" rel="noopener">Chrome</a>,
+        <a href="https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd" target="_blank" rel="noopener">Edge</a>,
+        <a href="https://addons.mozilla.org/firefox/addon/tampermonkey/" target="_blank" rel="noopener">Firefox</a> (non testé)</p>
+    </li>
+    <li>
+      <h2>Autorise les scripts</h2>
+      <ul>
+        <li>Clique sur l'icône en forme de pièce de puzzle, en haut à droite du navigateur.</li>
+        <li>Fais un clic droit sur <strong>Tampermonkey</strong>, puis choisis <strong>Gérer l'extension</strong>.</li>
+        <li>Active <strong>Autoriser les scripts utilisateur</strong>.</li>
+      </ul>
+      <p class="small">Tu ne vois pas cette option ? Ouvre la page des extensions et active le <strong>Mode développeur</strong>.</p>
+    </li>
+    <li>
+      <h2>Installe le bloqueur</h2>
+      <p>Une page Tampermonkey s'ouvre : clique sur <strong>Installer</strong>.</p>
+      <a class="btn" href="https://raw.githubusercontent.com/Genuge/vaft-ad-blocker-for-twitch-max-quality/main/vaft-ad-blocker-for-twitch-max-quality.user.js">Installer le bloqueur</a>
+      <p class="small">Tu vois une page remplie de code ? Tampermonkey n'est pas actif : reprends les étapes 1 et 2.</p>
+    </li>
+    <li>
+      <h2>Recharge Twitch</h2>
+      <p>Appuie sur <strong>F5</strong> sur la page de Twitch. C'est terminé.</p>
+    </li>
+  </ol>
+
+  <section class="help">
+    <h2>En cas de problème</h2>
+    <details><summary>L'image se met en pause au début d'une pub</summary><p>Ça peut arriver quand Twitch met la pub partout à la fois. Attends jusqu'à 40 secondes, le stream repart seul.</p></details>
+    <details><summary>Le bloqueur ne marche pas</summary><p>Désactive les autres bloqueurs faits pour Twitch, puis recharge la page. Vérifie aussi l'étape 2.</p></details>
+    <details><summary>Comment avoir les nouvelles versions ?</summary><p>Tampermonkey vérifie tout seul et installe les mises à jour.</p></details>
+    <details><summary>Comment le retirer ?</summary><p>Clique sur l'icône de Tampermonkey, ouvre le <strong>Tableau de bord</strong>, puis supprime le script avec la corbeille.</p></details>
+  </section>
+
+  <footer class="small">
+    <p>vaft ad blocker for twitch max quality. Projet non officiel, sans lien avec Twitch. <a href="https://github.com/Genuge/vaft-ad-blocker-for-twitch-max-quality">Code source et crédits</a></p>
+  </footer>
+</main>
+<script>
+  var ua = navigator.userAgent;
+  var store = document.getElementById('store');
+  if (/Edg\//.test(ua)) store.href = 'https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd';
+  else if (/Firefox\//.test(ua)) store.href = 'https://addons.mozilla.org/firefox/addon/tampermonkey/';
+  if (/Android|iPhone|iPad|Mobile/.test(ua)) document.getElementById('mobile').hidden = false;
+</script>
+</body>
+</html>
