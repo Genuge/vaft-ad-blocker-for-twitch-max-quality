@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         TwitchAdSolutions (vaft) - qualite max
+// @name         vaft ad blocker for twitch max quality
 // @namespace    https://github.com/pixeltris/TwitchAdSolutions
 // @version      37.2.0
 // @description  Multiple solutions for blocking Twitch ads (vaft)
