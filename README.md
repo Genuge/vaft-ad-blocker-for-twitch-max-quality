@@ -1,4 +1,4 @@
-# vaft qualité max
+# vaft ad blocker for twitch max quality
 
 Bloque les pubs vidéo sur Twitch en gardant la meilleure qualité d'image possible pendant la pub.
 Disponible en extension (Chrome, Edge) et en userscript (Tampermonkey).
@@ -16,7 +16,7 @@ Projet non officiel, sans lien avec Twitch.
 ## Installer le userscript (Tampermonkey)
 
 1. Crée un nouveau script dans Tampermonkey.
-2. Remplace tout son contenu par celui de `vaft-qualite-max.user.js`.
+2. Remplace tout son contenu par celui de `vaft-ad-blocker-for-twitch-max-quality.user.js`.
 3. Enregistre et recharge Twitch.
 
 N'active pas l'extension et le userscript en même temps, ni un autre bloqueur dédié à Twitch.
